@@ -1,0 +1,12 @@
+﻿# Sanitized profiles.yml
+# Secrets removed. Configure Databricks tokens via environment variables or GitHub Secrets.
+# Example placeholder values only.
+
+default:
+  outputs:
+    dev:
+      type: databricks
+      host: "https://<your-databricks-workspace>"
+      http_path: "/sql/1.0/warehouses/<warehouse-id>"
+      token: "<REDACTED>"
+  target: dev
