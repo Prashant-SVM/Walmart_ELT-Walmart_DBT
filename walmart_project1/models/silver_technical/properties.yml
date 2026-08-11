@@ -1,0 +1,20 @@
+model:
+    - name : product_t
+      coulumns:
+        -name: product_id
+        data_test:
+            - not_null
+            - unique:
+               config:
+                   where: "price > 0"
+
+        
+
+    - name : orders_t
+      coulumns:
+        -name: order_id
+        data_test:
+            -not_null
+            -unique
+
+               
